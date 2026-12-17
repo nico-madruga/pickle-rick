@@ -96,12 +96,11 @@ function prepareChars(chars)
 }
 
 inputPersonagens.addEventListener("input", (event) => {
+    event.preventDefault();
 
     let pesquisa = inputPersonagens.value.trim().toLowerCase();
 
     let encontrados = characters.filter((character) => character.name.toLowerCase().includes(pesquisa) || character.species.toLowerCase().includes(pesquisa));
-
-    
 
     prepareChars(encontrados);
 
@@ -122,6 +121,7 @@ filtroVivos.addEventListener("click", (event) => {
 })
 
 filtroMortos.addEventListener("click", (event) => {
+    event.preventDefault();
 
     let mortos = characters.filter((character) => character.status === "Dead");
 
@@ -129,6 +129,7 @@ filtroMortos.addEventListener("click", (event) => {
 })
 
 filtroDesconhecidos.addEventListener("click", (event) => {
+    event.preventDefault();
 
     let desconhecidos = characters.filter((character) => character.status === "unknown");
 
