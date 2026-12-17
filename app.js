@@ -100,7 +100,7 @@ inputPersonagens.addEventListener("input", (event) => {
 
     let pesquisa = inputPersonagens.value.trim().toLowerCase();
 
-    let encontrados = characters.filter((character) => character.name.toLowerCase().includes(pesquisa) || character.species.toLowerCase().includes(pesquisa));
+    let encontrados = characters.filter((character) => character.name.toLowerCase().includes(pesquisa) || character.species.toLowerCase().includes(pesquisa));    
 
     prepareChars(encontrados);
 

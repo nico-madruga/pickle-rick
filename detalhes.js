@@ -23,8 +23,6 @@ async function fetchAPI()
         if(!response.ok)
         {
             return false;
-            
-            throw new Error(`An error occurred while fetching, status code: ${response.status}`);
         }
 
         let data = await response.json();
