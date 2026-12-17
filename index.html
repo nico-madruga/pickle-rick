@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__content">
+            <div class="logo">
+                <span class="logo__icon">🧪</span>
+                <div>
+                    <h1>Dimension Explorer</h1>
+                    <p>Rick and Morty Database</p>
+                </div>
+            </div>
+
+            <span class="header__badge">MULTIVERSE DATABASE</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="hero__tag">INTERDIMENSIONAL ACCESS</span>
+            <h2>Explore the <span>Multiverse.</span></h2>
+            <p>Search through different dimensions and discover their inhabitants.</p>
+        </section>
+
+        <section class="controls">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="campoBusca"
+                    placeholder="Search characters..."
+                >
+            </div>
+            <a></a>
+            <div class="filters">
+                <button id="filtroTodos" class="filter filter--active">
+                    All
+                </button>
+
+                <button id="filtroVivos" class="filter">
+                    Alive
+                </button>
+
+                <button id="filtroMortos" class="filter">
+                    Dead
+                </button>
+
+                <button id="filtroDesconhecidos" class="filter">
+                    Unknown
+                </button>
+            </div>
+
+        </section>
+
+        <section class="results-header">
+            <div>
+                <h2>Character Database</h2>
+                <p>Known inhabitants of the multiverse</p>
+            </div>
+
+            <span id="contador">Loading characters...</span>
+        </section>
+
+        <section id="listaPersonagens" class="character-grid">
+            <!-- JavaScript will generate character cards here -->
+        </section>
+
+        <p id="mensagem" class="message"></p>
+
+    </main>
+
+    <footer class="footer">
+        <p>DIMENSION EXPLORER // MULTIVERSE DATABASE</p>
+        <p>Data provided by Rick and Morty API</p>
+    </footer>
+
+</body>
+</html>

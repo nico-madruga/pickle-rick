@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Details | Dimension Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="detalhes.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__content">
+            <div class="logo">
+                <span class="logo__icon">🧪</span>
+                <div>
+                    <h1>Dimension Explorer</h1>
+                    <p>Multiverse Character Database</p>
+                </div>
+            </div>
+
+            <a href="index.html" class="back-button">
+                ← Back to database
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="details-section">
+
+            <div class="details-image">
+                <img id="imagemPersonagem" src="" alt="">
+            </div>
+
+            <div id="details-content-id" class="details-content">
+
+                <span class="hero__tag">CHARACTER PROFILE</span>
+
+                <h2 id="nomePersonagem">Loading...</h2>
+
+                <span id="statusPersonagem" class="character-card__status">
+                    Unknown
+                </span>
+
+                <div class="details-information">
+
+                    <div class="detail-item">
+                        <span>Species</span>
+                        <strong id="especiePersonagem">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Gender</span>
+                        <strong id="generoPersonagem">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Origin</span>
+                        <strong id="origemPersonagem">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Last known location</span>
+                        <strong id="localPersonagem">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Number of episodes</span>
+                        <strong id="episodiosPersonagem">-</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <p id="mensagemDetalhes" class="message"></p>
+
+    </main>
+
+    <footer class="footer">
+        <p>DIMENSION EXPLORER // CHARACTER PROFILE</p>
+        <p>Data provided by Rick and Morty API</p>
+    </footer>
+
+</body>
+</html>
